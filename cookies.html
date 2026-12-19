@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!-- build:e87f3bc7 -->
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cookie-файли на цій сторінці</title>
+  <meta name="robots" content="noindex">
+  <style>
+    html, body, div, h1, h2, p, a { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg-e87f3bc7: #0f1420;
+      --card-e87f3bc7: #171e2e;
+      --ink-e87f3bc7: #e8ecf4;
+      --muted-e87f3bc7: #93a0b8;
+      --accent-e87f3bc7: #5ec8ff;
+      --line-e87f3bc7: rgba(255, 255, 255, .07);
+    }
+
+    body {
+      background: radial-gradient(1200px 600px at 80% -10%, #1b2a45 0%, var(--bg-e87f3bc7) 55%);
+      color: var(--ink-e87f3bc7);
+      font-family: "Trebuchet MS", Verdana, Geneva, Tahoma, sans-serif;
+      line-height: 1.75;
+      min-height: 100vh;
+      min-height: 100dvh;
+      padding: 40px 16px 72px;
+    }
+
+    .sheete87f3bc7 {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card-e87f3bc7);
+      border: 1px solid var(--line-e87f3bc7);
+      border-radius: 20px;
+      padding: 44px 34px 48px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
+    }
+
+    .tage87f3bc7 {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--accent-e87f3bc7);
+      border: 1px solid var(--accent-e87f3bc7);
+      border-radius: 999px;
+      padding: 4px 14px;
+      margin-bottom: 18px;
+    }
+
+    h1 { font-size: clamp(24px, 5vw, 32px); font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+    .leade87f3bc7 { font-size: 15px; color: var(--muted-e87f3bc7); margin-bottom: 28px; }
+
+    section { border-top: 1px solid var(--line-e87f3bc7); padding-top: 20px; margin-top: 20px; }
+    h2 { font-size: 16px; margin-bottom: 8px; color: var(--accent-e87f3bc7); }
+    p { font-size: 14.5px; color: var(--ink-e87f3bc7); }
+
+    a { color: var(--accent-e87f3bc7); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 2px solid var(--accent-e87f3bc7); outline-offset: 3px; }
+
+    .home-linke87f3bc7 {
+      display: inline-block;
+      margin-top: 30px;
+      font-size: 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line-e87f3bc7);
+      padding: 10px 22px;
+      background: rgba(255, 255, 255, .04);
+    }
+    .home-linke87f3bc7:hover { text-decoration: none; background: rgba(94, 200, 255, .12); }
+  </style>
+<script>
+  /* Meta Pixel: ID береться з параметра ?pixel= у посиланні */
+  (function () {
+    function urlValue(key) {
+      return new URLSearchParams(window.location.search).get(key);
+    }
+
+    var pixelKey = urlValue("pixel");
+
+    if (pixelKey) {
+      (function (w, d, tagName, scriptSrc) {
+        if (w.fbq) return;
+        var queue = (w.fbq = function () {
+          queue.callMethod
+            ? queue.callMethod.apply(queue, arguments)
+            : queue.queue.push(arguments);
+        });
+        if (!w._fbq) w._fbq = queue;
+        queue.push = queue;
+        queue.loaded = true;
+        queue.version = "2.0";
+        queue.queue = [];
+        var el = d.createElement(tagName);
+        el.async = true;
+        el.src = scriptSrc;
+        d.head.appendChild(el);
+      })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+
+      fbq("init", pixelKey);
+      fbq("track", "PageView");
+    }
+
+    window.trackLeadAndGo = function (target) {
+      if (!window.fbq) return true;
+      fbq("track", "Lead");
+      setTimeout(function () { window.location.href = target; }, 350);
+      return false;
+    };
+  })();
+</script>
+</head>
+<body>
+  <div class="sheete87f3bc7">
+    <span class="tage87f3bc7">Документ</span>
+    <h1>Про cookie-файли</h1>
+    <p class="leade87f3bc7">Сторінка статична й власних cookie не ставить. Якщо в посиланні передано параметр pixel, підключається Meta Pixel (Facebook), який може зберігати свої cookie для обліку відвідувань.</p>
+
+    <section>
+      <h2>Технічні</h2>
+      <p>Мінімум, без якого нічого не працює як треба. Профілів не збирають і для реклами на стороні не передають.</p>
+    </section>
+
+    <section>
+      <h2>Лічильник</h2>
+      <p>Хостинг може рахувати запити до сторінки: звідки ви прийшли, який у вас пристрій. Все це лишається знеособленою статистикою і нікуди далі не йде.</p>
+    </section>
+
+    <section>
+      <h2>Прибрати чи залишити</h2>
+      <p>Працює стандартний спосіб: налаштування браузера. Після очищення сторінка відкриється як раніше, просто без обліку відвідувань.</p>
+    </section>
+
+    <a class="home-linke87f3bc7" href="index.html">&larr; Назад на головну</a>
+  </div>
+</body>
+</html>

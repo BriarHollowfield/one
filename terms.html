@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<!-- build:cdc37407 -->
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Правила користування</title>
+  <meta name="robots" content="noindex">
+  <style>
+    html, body, div, h1, h2, p, a { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg-cdc37407: #0f1420;
+      --card-cdc37407: #171e2e;
+      --ink-cdc37407: #e8ecf4;
+      --muted-cdc37407: #93a0b8;
+      --accent-cdc37407: #5ec8ff;
+      --line-cdc37407: rgba(255, 255, 255, .07);
+    }
+
+    body {
+      background: radial-gradient(1200px 600px at 80% -10%, #1b2a45 0%, var(--bg-cdc37407) 55%);
+      color: var(--ink-cdc37407);
+      font-family: "Trebuchet MS", Verdana, Geneva, Tahoma, sans-serif;
+      line-height: 1.75;
+      min-height: 100vh;
+      min-height: 100dvh;
+      padding: 40px 16px 72px;
+    }
+
+    .sheetcdc37407 {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card-cdc37407);
+      border: 1px solid var(--line-cdc37407);
+      border-radius: 20px;
+      padding: 44px 34px 48px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
+    }
+
+    .tagcdc37407 {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--accent-cdc37407);
+      border: 1px solid var(--accent-cdc37407);
+      border-radius: 999px;
+      padding: 4px 14px;
+      margin-bottom: 18px;
+    }
+
+    h1 { font-size: clamp(24px, 5vw, 32px); font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+    .leadcdc37407 { font-size: 15px; color: var(--muted-cdc37407); margin-bottom: 28px; }
+
+    section { border-top: 1px solid var(--line-cdc37407); padding-top: 20px; margin-top: 20px; }
+    h2 { font-size: 16px; margin-bottom: 8px; color: var(--accent-cdc37407); }
+    p { font-size: 14.5px; color: var(--ink-cdc37407); }
+
+    a { color: var(--accent-cdc37407); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 2px solid var(--accent-cdc37407); outline-offset: 3px; }
+
+    .home-linkcdc37407 {
+      display: inline-block;
+      margin-top: 30px;
+      font-size: 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line-cdc37407);
+      padding: 10px 22px;
+      background: rgba(255, 255, 255, .04);
+    }
+    .home-linkcdc37407:hover { text-decoration: none; background: rgba(94, 200, 255, .12); }
+  </style>
+<script>
+  /* Meta Pixel: ID береться з параметра ?pixel= у посиланні */
+  (function () {
+    function urlValue(key) {
+      return new URLSearchParams(window.location.search).get(key);
+    }
+
+    var pixelKey = urlValue("pixel");
+
+    if (pixelKey) {
+      (function (w, d, tagName, scriptSrc) {
+        if (w.fbq) return;
+        var queue = (w.fbq = function () {
+          queue.callMethod
+            ? queue.callMethod.apply(queue, arguments)
+            : queue.queue.push(arguments);
+        });
+        if (!w._fbq) w._fbq = queue;
+        queue.push = queue;
+        queue.loaded = true;
+        queue.version = "2.0";
+        queue.queue = [];
+        var el = d.createElement(tagName);
+        el.async = true;
+        el.src = scriptSrc;
+        d.head.appendChild(el);
+      })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+
+      fbq("init", pixelKey);
+      fbq("track", "PageView");
+    }
+
+    window.trackLeadAndGo = function (target) {
+      if (!window.fbq) return true;
+      fbq("track", "Lead");
+      setTimeout(function () { window.location.href = target; }, 350);
+      return false;
+    };
+  })();
+</script>
+</head>
+<body>
+  <div class="sheetcdc37407">
+    <span class="tagcdc37407">Документ</span>
+    <h1>Правила користування</h1>
+    <p class="leadcdc37407">Короткий список того, що варто знати перед переходом. Читається за хвилину.</p>
+
+    <section>
+      <h2>Для чого існує ця сторінка</h2>
+      <p>Вона нічого не продає і нічого не пропонує. Єдина її функція — перекинути вас у Telegram-канал одним дотиком до кнопки.</p>
+    </section>
+
+    <section>
+      <h2>Ми та Telegram</h2>
+      <p>Кнопка відкриває чужий сервіс. За його правила, стабільність і поводження з даними відповідає Telegram, тож претензії на цей рахунок варто адресувати їм.</p>
+    </section>
+
+    <section>
+      <h2>Без гарантій</h2>
+      <p>Ми не можемо обіцяти, що сторінка працюватиме без жодного збою. Рішення, які ви ухвалюєте на основі матеріалів каналу, залишається вашою справою.</p>
+    </section>
+
+    <section>
+      <h2>Оновлення</h2>
+      <p>Текст час від часу правимо. Чинна версія завжди та, що перед вами, — окремих розсилок на цю тему не буде.</p>
+    </section>
+
+    <a class="home-linkcdc37407" href="index.html">&larr; Назад на головну</a>
+  </div>
+</body>
+</html>
